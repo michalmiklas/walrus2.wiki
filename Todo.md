@@ -1,0 +1,11 @@
+- ~Install jikes~
+- ~Install Java3D v1.2.1 (or later)~
+- ~Fix NoClassDefFound error when running Walrus~
+- ~Update README~
+- ~Run Walrus on tonic~
+- ~Make basic graphs for Walrus~
+- Make a graph of the file with the autonomous system data from October 1, 2017
+- Color nodes
+- Create beautiful pictures for the website
+- Update Walrus using modern libraries
+- Implement wishlist features
